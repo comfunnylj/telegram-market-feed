@@ -530,6 +530,26 @@
         "sha256": "c27509af2b46d09bb4c0028283c7e4102476a18a934ce6c083acf82e540b8c0c",
         "size": 373209
       }
+    },
+    {
+      "dedup_key": "energy:16fb30cf62e9ba230d62bc48a6e5e697e78e01c432d562a777c851080e648654",
+      "created_at": "2026-12-04T09:32:15.576+09:00",
+      "not_before": "2026-12-04T09:37:15.576+09:00",
+      "expires_at": "2026-12-04T09:42:15.576+09:00",
+      "topic": "원자재",
+      "text": "12/03 에너지 시장 한눈에\n\n1. 미국 휘발유·중간유분·제트유 재고가 함께 늘었어.\n2. 정유 가동률은 97.8%로 올라 단기 공급 완충이 커졌어.\n3. 인도 11월 휘발유 소비는 전년보다 9.71% 늘었지만 경유·LPG·항공유는 줄었어.\n\n주요 기관 유가 전망·최신 확인본\nEIA(11/10): 2027년 Brent 현물 평균 85.78달러, 4분기 약 77달러/배럴 — 중동 생산 회복·재고 재축적 전제.\nGoldman Sachs(11/18): 2027년 Brent 평균 88달러, 12월 초 78달러/배럴 — 수송 적응·공급과잉 전제.\nJ.P. Morgan Private Bank(11월호, 11/6 기준): 2027년 말 WTI 69~75달러, Brent 72~78달러/배럴 — 평화 합의·호르무즈 정상화 전제. 변경 없는 최신 확인본이야.\n\n실제 유가 | 오피넷 12/03, 미국달러/배럴\nWTI 84.36(-2.63, NYMEX 선물)\nBrent 92.94(-2.39, ICE 선물)\nDubai 87.92(-1.68, 현물 평가·추정값)\n변동은 같은 정의의 12/02 관측과 비교했어. 계약월·정산 여부는 표에 없어 추정하지 않았고 실시간 가격도 아니야.\nhttps://www.opinet.co.kr/glopcoilSelect.do\n\nEIA의 11/27 종료 주간 자료를 보면 휘발유 재고는 218.8 million barrels로 1.1 million 늘었어. 중간유분은 106.8 million으로 1.2 million, 제트유는 45.4 million으로 2.2 million 증가했어.\n\n정유 원유투입은 17.405 million b/d로 58 kb/d 늘고 가동률은 97.5%에서 97.8%로 올랐어.\n해석: 높은 가동과 제품재고 증가가 함께 나타나 단기 공급 여유는 커졌어. 다만 중간유분 재고는 전년 동기보다 6.5% 낮아 구조적 타이트함이 끝났다고 보긴 어려워.\nhttps://www.eia.gov/petroleum/supply/weekly/\n\n인도 11월 잠정 소비는 제품별로 갈렸어. 휘발유는 3.85 million tonnes로 전년보다 9.71% 늘었지만 경유는 8.28 million tonnes로 3.21% 줄었어. LPG는 2.46 million tonnes로 13.21%, ATF는 770,500 tonnes로 2.24% 감소했어.\n해석: 휘발유 강세를 전체 제품 수요의 동반 강세로 읽으면 안 돼. 경유·LPG·항공유와 나눠 봐야 해. 신규 납사 변화는 확인하지 못했어.\nhttps://ppac.gov.in/consumption/products-wise\n\n전망 출처\nEIA https://www.eia.gov/OUTLOOKS/STEO/\nGoldman Sachs https://d3cobg6h0snvt3.cloudfront.net/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption\nJ.P. Morgan https://privatebank.jpmorgan.com/content/dam/jpm-pb-aem/global/en/documents/the-november-view.pdf#page=37",
+      "parts": [
+        "12/03 에너지 시장 한눈에\n\n1. 미국 휘발유·중간유분·제트유 재고가 함께 늘었어.\n2. 정유 가동률은 97.8%로 올라 단기 공급 완충이 커졌어.\n3. 인도 11월 휘발유 소비는 전년보다 9.71% 늘었지만 경유·LPG·항공유는 줄었어.\n\n주요 기관 유가 전망·최신 확인본\nEIA(11/10): 2027년 Brent 현물 평균 85.78달러, 4분기 약 77달러/배럴 — 중동 생산 회복·재고 재축적 전제.\n",
+        "Goldman Sachs(11/18): 2027년 Brent 평균 88달러, 12월 초 78달러/배럴 — 수송 적응·공급과잉 전제.\nJ.P. Morgan Private Bank(11월호, 11/6 기준): 2027년 말 WTI 69~75달러, Brent 72~78달러/배럴 — 평화 합의·호르무즈 정상화 전제. 변경 없는 최신 확인본이야.\n\n실제 유가 | 오피넷 12/03, 미국달러/배럴\nWTI 84.36(-2.63, NYMEX 선물)\nBrent 92.94(-2.39, ICE 선물)\nDubai 87.92(-1.68, 현물 평가·추정값)\n",
+        "변동은 같은 정의의 12/02 관측과 비교했어. 계약월·정산 여부는 표에 없어 추정하지 않았고 실시간 가격도 아니야.\nhttps://www.opinet.co.kr/glopcoilSelect.do\n\nEIA의 11/27 종료 주간 자료를 보면 휘발유 재고는 218.8 million barrels로 1.1 million 늘었어. 중간유분은 106.8 million으로 1.2 million, 제트유는 45.4 million으로 2.2 million 증가했어.\n\n정유 원유투입은 17.405 million b/d로 58 kb/d 늘고 가동률은 97.5%에서 97.8%로 올랐어.\n",
+        "해석: 높은 가동과 제품재고 증가가 함께 나타나 단기 공급 여유는 커졌어. 다만 중간유분 재고는 전년 동기보다 6.5% 낮아 구조적 타이트함이 끝났다고 보긴 어려워.\nhttps://www.eia.gov/petroleum/supply/weekly/\n\n인도 11월 잠정 소비는 제품별로 갈렸어. 휘발유는 3.85 million tonnes로 전년보다 9.71% 늘었지만 경유는 8.28 million tonnes로 3.21% 줄었어. LPG는 2.46 million tonnes로 13.21%, ATF는 770,500 tonnes로 2.24% 감소했어.\n",
+        "해석: 휘발유 강세를 전체 제품 수요의 동반 강세로 읽으면 안 돼. 경유·LPG·항공유와 나눠 봐야 해. 신규 납사 변화는 확인하지 못했어.\nhttps://ppac.gov.in/consumption/products-wise\n\n전망 출처\nEIA https://www.eia.gov/OUTLOOKS/STEO/\nGoldman Sachs https://d3cobg6h0snvt3.cloudfront.net/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption\nJ.P. Morgan https://privatebank.jpmorgan.com/content/dam/jpm-pb-aem/global/en/documents/the-november-view.pdf#page=37"
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/comfunnylj/telegram-market-feed/857c98e3ddebfe766d4a2942447af973f36b28d3/social-publisher/media/energy-16fb30cf62e9ba230d62bc48a6e5e697e78e01c432d562a777c851080e648654.jpg",
+        "sha256": "2d04c09cfdde275e6c7e628341545b94707454fe3715e0ec8022d8c2e4f364ee",
+        "size": 430741
+      }
     }
   ]
 }
